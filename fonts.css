@@ -1,0 +1,12 @@
+@font-face {
+   font-family: "Cinzel Bold";
+   src: url("fonts/Cinzel Black.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat Thin Italic.woff2") format("woff2");
+   font-weight: normal;
+   font-style: italic;
+}

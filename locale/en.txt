@@ -1,0 +1,30 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_EC0FB86C_FA16_9F2E_41D5_448672AA6630.label = IMG_20260812_141814_00_428
+panorama_EEE9C78D_FA17_71EE_41E9_3FD0481C4B79.label = IMG_20260812_141855_00_429
+panorama_EEE9B176_FA17_913A_41EE_A88A034C4B3C.label = IMG_20260812_141935_00_430
+panorama_EEE99CD6_FA17_977A_41D0_9E0A3905FF88.label = IMG_20260812_142034_00_431
+
+## Skin
+
+### Button
+Button_EC083BFB_FA1A_9135_41E2_EF07D8BD0F7B.label = PANORAMA LIST
+Button_EC083BFB_FA1A_9135_41E2_EF07D8BD0F7B_mobile.label = PANORAMA LIST
+
+### Image
+Image_EC080BFB_FA1A_9135_41B5_54D03E9BED47.url = skin/Image_EC080BFB_FA1A_9135_41B5_54D03E9BED47_en.png
+Image_EC080BFB_FA1A_9135_41B5_54D03E9BED47_mobile.url = skin/Image_EC080BFB_FA1A_9135_41B5_54D03E9BED47_mobile_en.png
+
+### Multiline Text
+HTMLText_EC5D1682_FA1A_93D7_41BD_6B284BBF0E14_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.3333333333333335vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.33vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.3333333333333335vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.33vh;font-family:'Bebas Neue Bold';">Panorama list:</SPAN></SPAN></DIV></div>
+HTMLText_EC5D1682_FA1A_93D7_41BD_6B284BBF0E14.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.33vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.33vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.6499999999999995vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.65vh;font-family:'Bebas Neue Bold';">Panorama list:</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Oesman Efendi
